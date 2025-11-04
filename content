@@ -1,0 +1,330 @@
+📘 Day 1–2 → Lists & Tuples
+
+Learn: slicing, append, insert, pop, del, sorted, enumerate, list comprehension
+
+Problems:
+
+Reverse an array
+
+Find 2nd largest element
+
+Rotate array (using slicing)
+
+📘 Day 3–4 → Stack & Queue
+
+Implement stack using:
+
+list
+
+collections.deque
+
+Class-based stack (OOP)
+
+Implement queue using:
+
+deque
+
+Class-based queue
+
+Problems:
+
+Valid Parentheses (LeetCode #20)
+
+Next Greater Element
+
+Implement Queue using Stack / Stack using Queue
+
+📘 Day 5–6 → Linked List
+
+Implement Node and LinkedList classes
+
+Functions: insert, delete, search, reverse
+
+Problems:
+
+Reverse Linked List
+
+Detect Cycle in Linked List
+
+Merge Two Sorted Lists
+
+📘 Day 7 → Revision & Mini Project
+
+Mini Project: Implement a Browser History System using stack (back/forward buttons simulation)
+
+🌳 Week 2 – Trees & Binary Search Trees (BST)
+
+🕐 Duration: 7 days
+
+📘 Day 1–2 → Binary Tree Basics
+
+Create tree node class
+
+Recursive traversals: inorder, preorder, postorder
+
+Problem: Find height of tree, count nodes, leaf nodes
+
+📘 Day 3–4 → Binary Search Tree (BST)
+
+Implement insert, search, delete
+
+Problems:
+
+Lowest Common Ancestor
+
+Validate BST
+
+Kth Smallest Element
+
+📘 Day 5–6 → Level Order & DFS/BFS
+
+Implement BFS using deque
+
+Implement DFS recursively
+
+Problem:
+
+Zigzag level order traversal
+
+Sum of nodes at each level
+
+📘 Day 7 → Mini Project
+
+Mini Project: File System Simulator
+
+Use tree structure to represent folders/files
+
+Operations: add folder, delete folder, print structure
+
+🌐 Week 3 – Graphs, Recursion & Miscellaneous
+
+🕐 Duration: 6–7 days
+
+📘 Day 1–2 → Graph Basics
+
+Represent graph using:
+
+Adjacency List (dict)
+
+Adjacency Matrix (list of lists)
+
+Implement BFS & DFS
+
+Problems:
+
+Number of Connected Components
+
+Path Exists Between Two Nodes
+
+📘 Day 3–4 → Weighted Graph & Topological Sort
+
+Implement Graph with weights (dict[str, list[tuple]])
+
+Topological Sort (DFS-based)
+
+Problems:
+
+Detect Cycle (Directed Graph)
+
+Course Schedule (LeetCode #207)
+
+📘 Day 5–6 → Recursion & Backtracking
+
+Classic problems:
+
+Factorial / Fibonacci
+
+N-Queens
+
+Subset Sum / Permutations
+
+📘 Day 7 → Final Mini Project
+
+Mini Project: Graph Traversal Visualizer (Console-based)
+
+Input: graph (adjacency list)
+
+Show BFS and DFS traversal orders
+
+🧠 Bonus Tips
+
+Use Jupyter Notebook or VS Code to run small snippets — see outputs clearly.
+
+After each week, make a mini GitHub repo (python-dsa-week1, week2, etc.) — this builds your portfolio naturally.
+
+Use LeetCode filters → select language “Python” to practice the same questions you did in C++.
+
+🔥 Result After 3 Weeks
+
+✅ You’ll be able to write any DSA logic confidently in Python
+✅ You’ll be interview-ready for Python-based roles
+✅ You’ll have 3 small projects + several implementations for GitHub
+
+Would you like me to give you the exact list of coding questions (LeetCode/GFG) for this plan — topic-wise (Week 1, 2, 3) — so you can directly start solving them?
+
+You said:
+yes bro
+ChatGPT said:
+
+Perfect bro 🔥
+Here’s your complete DSA-in-Python coding roadmap with problem list — topic-wise and week-wise — so you can start solving directly (LeetCode or GFG).
+
+This will help you master Python for interviews while strengthening your DSA concepts that you already know in C++ 💪
+
+🧩 WEEK 1 – Core Linear Data Structures
+🎯 Goal: Get comfortable with Python syntax + stack/queue/list/linked list implementations
+📘 DAY 1–2 → Arrays & Lists
+
+👉 Practice basic array manipulation using Python lists
+Concepts: slicing, loops, max(), sum(), sorted(), list comprehension
+
+Problems:
+
+Two Sum – LeetCode #1
+
+Best Time to Buy and Sell Stock – LeetCode #121
+
+Move Zeroes – LeetCode #283
+
+Rotate Array – LeetCode #189
+
+Contains Duplicate – LeetCode #217
+
+📘 DAY 3–4 → Stack & Queue
+
+👉 Implement manually and use built-in deque
+
+Stack Problems:
+
+Valid Parentheses – LeetCode #20
+
+Min Stack – LeetCode #155
+
+Next Greater Element – LeetCode #496
+
+Queue Problems:
+4. Implement Queue using Stacks – LeetCode #232
+
+5. Number of Recent Calls – LeetCode #933
+
+📘 DAY 5–6 → Linked List
+
+👉 Implement Node and LinkedList classes
+
+Problems:
+
+Reverse Linked List – LeetCode #206
+
+Merge Two Sorted Lists – LeetCode #21
+
+Linked List Cycle – LeetCode #141
+
+Middle of the Linked List – LeetCode #876
+
+📘 DAY 7 → Mini Project
+
+Project Idea: Browser History System (Back/Forward navigation using two stacks)
+
+🌳 WEEK 2 – Trees and BSTs
+🎯 Goal: Implement trees + recursion comfortably in Python
+📘 DAY 1–2 → Binary Tree Basics
+
+Problems:
+
+Maximum Depth of Binary Tree – LeetCode #104
+
+Diameter of Binary Tree – LeetCode #543
+
+Same Tree – LeetCode #100
+
+Invert Binary Tree – LeetCode #226
+
+📘 DAY 3–4 → Binary Search Tree (BST)
+
+Problems:
+
+Search in a BST – LeetCode #700
+
+Insert into a BST – LeetCode #701
+
+Validate BST – LeetCode #98
+
+Lowest Common Ancestor of BST – LeetCode #235
+
+📘 DAY 5–6 → Level Order & Traversals
+
+Problems:
+
+Binary Tree Level Order Traversal – LeetCode #102
+
+Zigzag Level Order Traversal – LeetCode #103
+
+Maximum Level Sum of Binary Tree – LeetCode #1161
+
+📘 DAY 7 → Mini Project
+
+Project Idea: File System Tree Visualizer
+
+Represent folders/files as nodes
+
+Show structure recursively
+
+🌐 WEEK 3 – Graphs, Recursion & Backtracking
+🎯 Goal: BFS, DFS, adjacency list representation & recursion confidence
+📘 DAY 1–2 → Graph Traversals
+
+Problems:
+
+Number of Provinces – LeetCode #547
+
+Graph BFS – GFG Practice
+
+Graph DFS – GFG Practice
+
+📘 DAY 3–4 → Topological Sort, Cycle Detection
+
+Problems:
+
+Course Schedule – LeetCode #207
+
+Course Schedule II – LeetCode #210
+
+Detect Cycle in Directed Graph – GFG
+
+📘 DAY 5–6 → Recursion & Backtracking
+
+Problems:
+
+Subsets – LeetCode #78
+
+Permutations – LeetCode #46
+
+Combination Sum – LeetCode #39
+
+N-Queens – LeetCode #51
+
+📘 DAY 7 → Mini Project
+
+Project Idea:
+Graph Traversal Visualizer (console output for BFS & DFS order)
+
+🧠 Optional (If You Have Time After 3 Weeks)
+
+Heap / Priority Queue:
+
+Kth Largest Element – LeetCode #215
+
+Top K Frequent Elements – LeetCode #347
+
+Hashing:
+
+Two Sum – LeetCode #1
+
+Group Anagrams – LeetCode #49
+
+🎯 Final Output After 3 Weeks
+
+✅ You’ll be able to implement all DSA structures confidently in Python
+✅ 3 mini projects (Stack-based, Tree-based, Graph-based)
+✅ 30–40 LeetCode-level problems done in Python
+✅ Ready for coding rounds in Python
